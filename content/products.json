@@ -433,6 +433,25 @@
         "/assets/products/QY-SRSS50-01_mwx3uwe81.webp",
         "/assets/products/QY-SRSS50-01_mwx3uwe82.webp"
       ]
+    },
+    {
+      "code": "SL-LRRR100-01",
+      "category": "glass-bottle",
+      "capacity": "100ml",
+      "dimensions": "49.0 x 109.0",
+      "material": "유리",
+      "neck": "Ø20",
+      "family": "",
+      "type": "bottle",
+      "moq": "5000",
+      "imported": false,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/SL-LRRR100-01_mx2wlcxb0.webp",
+        "/assets/products/SL-LRRR100-01_mx2wlcxb1.webp",
+        "/assets/products/SL-LRRR100-01_mx2wlcxb2.webp"
+      ]
     }
   ]
 }
