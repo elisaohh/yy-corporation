@@ -452,6 +452,26 @@
         "/assets/products/SL-LRRR100-01_mx2wlcxb1.webp",
         "/assets/products/SL-LRRR100-01_mx2wlcxb2.webp"
       ]
+    },
+    {
+      "code": "QY-PSSS30-01",
+      "category": "glass-bottle",
+      "capacity": "30ml",
+      "dimensions": "45.0 x 56.0",
+      "material": "유리",
+      "neck": "",
+      "family": "",
+      "type": "perfume",
+      "moq": "10,000개",
+      "imported": true,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/QY-PSSS30-01_mx2zpthj0.webp",
+        "/assets/products/QY-PSSS30-01_mx2zpthj1.webp",
+        "/assets/products/QY-PSSS30-01_mx2zpthj2.webp",
+        "/assets/products/QY-PSSS30-01_mx2zpthj3.webp"
+      ]
     }
   ]
 }
