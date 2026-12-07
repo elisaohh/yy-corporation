@@ -472,6 +472,26 @@
         "/assets/products/QY-PSSS30-01_mx2zpthj2.webp",
         "/assets/products/QY-PSSS30-01_mx2zpthj3.webp"
       ]
+    },
+    {
+      "code": "QY-SRSS30-03",
+      "category": "glass-bottle",
+      "capacity": "30ml",
+      "dimensions": "33.0 x 93.0",
+      "material": "유리",
+      "neck": "Ø18",
+      "family": "",
+      "type": "bottle",
+      "moq": "10,000개",
+      "imported": false,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/QY-SRSS30-03_mxcllo3x0.webp",
+        "/assets/products/QY-SRSS30-03_mxcllo3x1.webp",
+        "/assets/products/QY-SRSS30-03_mxcllo3x2.webp",
+        "/assets/products/QY-SRSS30-03_mxcllo3x3.webp"
+      ]
     }
   ]
 }
