@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   verification: { other: { "naver-site-verification": "893574d475ba08549a5b2b24d7440fcd279bcac5" } },
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.nameKo} ${siteConfig.name} | 화장품 용기 패키징`,
+    default: `${siteConfig.nameKo} | 코스메틱`,
     template: `%s | ${siteConfig.nameKo}`,
   },
   description: siteConfig.description,
-  applicationName: siteConfig.nameKo,
+  applicationName: siteConfig.name,
   // 페이지마다 자기 주소를 대표 주소로(./ = 현재 페이지)
   alternates: { canonical: "./" },
   openGraph: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: "./",
     // 구글 검색 결과의 '사이트 이름'과 같은 값으로 맞춘다(구조화 데이터 WebSite.name과 일치)
-    siteName: siteConfig.nameKo,
+    siteName: siteConfig.name,
   },
 };
 
@@ -56,8 +56,8 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": `${siteConfig.url}/#website`,
-      name: siteConfig.nameKo,
-      alternateName: [siteConfig.name, "와이와이 코퍼레이션"],
+      name: siteConfig.name,
+      alternateName: [siteConfig.nameKo, "와이와이 코퍼레이션"],
       url: siteConfig.url,
       inLanguage: "ko-KR",
       publisher: { "@id": `${siteConfig.url}/#organization` },
