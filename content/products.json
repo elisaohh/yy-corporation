@@ -550,6 +550,26 @@
         "/assets/products/SL-SRSS50-03_mxiobzws1.webp",
         "/assets/products/SL-SRSS50-03_mxiobzws2.webp"
       ]
+    },
+    {
+      "code": "QY-SSRR25-01",
+      "category": "glass-bottle",
+      "capacity": "25ml",
+      "dimensions": "35.5 x 68.0",
+      "material": "유리",
+      "neck": "Ø18",
+      "family": "",
+      "type": "bottle",
+      "moq": "10,000개",
+      "imported": true,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/QY-SSRR25-01_mxmnoxx90.webp",
+        "/assets/products/QY-SSRR25-01_mxmnoxx91.webp",
+        "/assets/products/QY-SSRR25-01_mxmnoxx92.webp",
+        "/assets/products/QY-SSRR25-01_mxmnoxx93.webp"
+      ]
     }
   ]
 }
