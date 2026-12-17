@@ -590,6 +590,25 @@
         "/assets/products/QY-SSRR30-01_mxmnqm602.webp",
         "/assets/products/QY-SSRR30-01_mxmns4nh0.webp"
       ]
+    },
+    {
+      "code": "SL-SRRS30-01",
+      "category": "glass-bottle",
+      "capacity": "30ml",
+      "dimensions": "44.0 x 59.6",
+      "material": "유리",
+      "neck": "Ø18",
+      "family": "",
+      "type": "bottle",
+      "moq": "5,000개",
+      "imported": false,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/SL-SRRS30-01_mxqu2ee00.webp",
+        "/assets/products/SL-SRRS30-01_mxqu2ee01.webp",
+        "/assets/products/SL-SRRS30-01_mxqu2ee02.webp"
+      ]
     }
   ]
 }
