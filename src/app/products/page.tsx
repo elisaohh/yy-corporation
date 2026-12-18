@@ -13,7 +13,7 @@ export const metadata: Metadata = { title: "제품", description: "와이와이�
 const productIntro = "다양한 용량과 디자인의 프리미엄 화장품 유리용기를 제공합니다. 제품을 선택하면 규격을 확인하고 바로 문의할 수 있습니다.";
 
 /** 카탈로그 PDF — 새 호를 낼 때 public/downloads/에 파일을 넣고 이 경로 · 용량만 바꾼다 */
-const CATALOG = { href: "/downloads/YY_Glass_Catalog_2026_Vol01.pdf", size: "23MB" };
+const CATALOG = { href: "/downloads/YY_Glass_Catalog_2026_Vol01.pdf", size: "3.8MB" };
 
 
 export default function ProductsPage() {
