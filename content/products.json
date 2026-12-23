@@ -609,6 +609,26 @@
         "/assets/products/SL-SRRS30-01_mxqu2ee01.webp",
         "/assets/products/SL-SRRS30-01_mxqu2ee02.webp"
       ]
+    },
+    {
+      "code": "QY-SRSS20-01",
+      "category": "glass-bottle",
+      "capacity": "20ml",
+      "dimensions": "37.0 x 54.0",
+      "material": "유리",
+      "neck": "Ø20",
+      "family": "",
+      "type": "bottle",
+      "moq": "100000",
+      "imported": true,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/QY-SRSS20-01_mxzfriaw0.webp",
+        "/assets/products/QY-SRSS20-01_mxzfriaw1.webp",
+        "/assets/products/QY-SRSS20-01_mxzfriaw2.webp",
+        "/assets/products/QY-SRSS20-01_mxzfriaw3.webp"
+      ]
     }
   ]
 }
