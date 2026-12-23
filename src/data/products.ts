@@ -1,4 +1,5 @@
 import data from "../../content/products.json";
+import { formatDimensions, formatMoq } from "@/lib/productFormat";
 import { DEFAULT_GLASS_TYPE, GLASS_CATEGORY } from "./categories";
 
 /**
@@ -69,12 +70,12 @@ export const products: Product[] = (data.items as ProductEntry[]).map((item) => 
     images: (item.images ?? []).filter(Boolean),
     code,
     capacity: text(item.capacity),
-    dimensions: text(item.dimensions),
+    dimensions: text(formatDimensions(item.dimensions ?? "")),
     material: text(item.material),
     neck: text(item.neck),
     family: text(item.family),
     type: (item.category || GLASS_CATEGORY) === GLASS_CATEGORY ? item.type || DEFAULT_GLASS_TYPE : null,
-    moq: text(item.moq) ?? productMoq,
+    moq: text(formatMoq(item.moq ?? "")) ?? productMoq,
     imported: item.imported ?? false,
     description: text(item.description),
     home: item.home ?? false,

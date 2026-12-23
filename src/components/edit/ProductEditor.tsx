@@ -8,6 +8,7 @@ import { deleteProduct, EditError, loadProducts, saveProduct, type NewImage, typ
 import { toWebp } from "@/lib/edit/image";
 import { fileToBase64 } from "@/lib/edit/repo";
 import type { EditSession } from "@/lib/edit/session";
+import { formatDimensions, formatMoq } from "@/lib/productFormat";
 import { Drawer, Field, iconButton, Notice, Spinner, textButton, Toggle } from "./ui";
 
 const EMPTY: ProductEntry = {
@@ -111,7 +112,7 @@ export function ProductEditor({
     if (!form || codeError || imageError) return;
     setBusy("save");
     setError("");
-    const clean = { ...form, code: form.code.trim(), capacity: form.capacity.trim(), dimensions: form.dimensions.trim(), material: form.material.trim(), neck: form.neck.trim(), family: form.family.trim(), moq: form.moq.trim(), description: form.description.trim() };
+    const clean = { ...form, code: form.code.trim(), capacity: form.capacity.trim(), dimensions: formatDimensions(form.dimensions), material: form.material.trim(), neck: form.neck.trim(), family: form.family.trim(), moq: formatMoq(form.moq), description: form.description.trim() };
     try {
       const sha = await saveProduct(session, clean, code, uploads);
       onSaved(sha, code ? `${clean.code} 저장했습니다.` : `${clean.code} 추가했습니다.`, `/products/${clean.code.toLowerCase()}`);
@@ -203,7 +204,7 @@ export function ProductEditor({
             <Field label="용량" hint="예: 30ml">
               {(p) => <input id={p.id} aria-describedby={p.describedBy} className={p.className} value={form.capacity} onChange={(e) => set("capacity", e.target.value)} />}
             </Field>
-            <Field label="사이즈" hint="예: 38.0 × 74.4">
+            <Field label="사이즈" hint="예: 38.0 x 74.4">
               {(p) => <input id={p.id} aria-describedby={p.describedBy} className={p.className} value={form.dimensions} onChange={(e) => set("dimensions", e.target.value)} />}
             </Field>
             <Field label="재질">
