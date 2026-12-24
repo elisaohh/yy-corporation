@@ -629,6 +629,26 @@
         "/assets/products/QY-SRSS20-01_mxzfriaw2.webp",
         "/assets/products/QY-SRSS20-01_mxzfriaw3.webp"
       ]
+    },
+    {
+      "code": "QY-SSRR40-01",
+      "category": "glass-bottle",
+      "capacity": "40ml",
+      "dimensions": "40.5 x 82.0",
+      "material": "유리",
+      "neck": "Ø22",
+      "family": "QY-SSRR25-01",
+      "type": "bottle",
+      "moq": "10,000개",
+      "imported": true,
+      "description": "",
+      "home": false,
+      "images": [
+        "/assets/products/QY-SSRR40-01_my14wsis0.webp",
+        "/assets/products/QY-SSRR40-01_my14wsis1.webp",
+        "/assets/products/QY-SSRR40-01_my14wsis2.webp",
+        "/assets/products/QY-SSRR40-01_my14wsis3.webp"
+      ]
     }
   ]
 }
